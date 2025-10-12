@@ -24,7 +24,7 @@ export default function Aswath() {
                   <h1 className="text-3xl md:text-4xl font-bold text-white mb-3 hover:text-cyan-300 transition-colors duration-300">
                     Aswath S A
                   </h1>
-                  <p className="text-xl mb-2 font-medium text-cyan-100 hover:text-white transition-colors duration-300">Software Engineer | Computer Science Student</p>
+                  <p className="text-xl mb-2 font-medium text-cyan-100 hover:text-white transition-colors duration-300">Computer Science Engineering</p>
                   <p className="text-lg text-blue-200 hover:text-cyan-200 transition-colors duration-300">Third Year Student | Technology Consultant</p>
                   <div className="mt-4 text-sm text-blue-300">
                 

@@ -36,7 +36,7 @@ export default function Home() {
                           Aswath S A
                         </h3>
                         <p className="text-sm text-gray-300">
-                          Software Engineer | CS Student
+                          Computer Science Engineering
                         </p>
                         <p className="text-xs text-gray-400 mt-1">
                           Technology Consultant • Third Year
