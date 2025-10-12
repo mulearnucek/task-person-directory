@@ -42,6 +42,29 @@ export default function Home() {
               </div>
             </Link>
 
+            <Link href="/aadithya-suresh" className="group">
+              <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 p-6 border border-gray-200 dark:border-gray-700 hover:scale-105">
+                <div className="flex items-center space-x-4">
+                  <div className="flex-shrink-0">
+                    <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-green-500 rounded-full flex items-center justify-center text-white font-semibold text-lg">
+                      A
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-xl font-semibold text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                      Aadithya Suresh
+                    </h3>
+                    <p className="text-sm text-gray-600 dark:text-gray-400">
+                      Computer Science Student
+                    </p>
+                    <p className="text-xs text-gray-500 dark:text-gray-500 mt-1">
+                      Age: 19 • Third Year
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </Link>
+
           </div>
         </main>
       </div>
