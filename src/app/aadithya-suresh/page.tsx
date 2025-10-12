@@ -3,6 +3,39 @@ import Navbar from "@/components/Navbar";
 export default function AadithyaSureshPage() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-900 dark:to-gray-800">
+    <style>{`
+      @keyframes cardExpand {
+        0% {
+          transform: scale(1);
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        100% {
+          transform: scale(1.02);
+          box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+      }
+
+      @keyframes skillExpand {
+        0% {
+          transform: scale(1);
+        }
+        100% {
+          transform: scale(1.1);
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+      }
+
+      .project-card:hover,
+      .education-card:hover,
+      .experience-card:hover {
+        animation: cardExpand 0.4s ease-out forwards;
+      }
+
+      .skill-badge:hover {
+        animation: skillExpand 0.4s ease-out forwards;
+        
+      }
+    `}</style>
       <Navbar />
       <div className="container mx-auto px-4 py-12">
 
@@ -49,25 +82,25 @@ export default function AadithyaSureshPage() {
                   Skills & Interests
                 </h2>
                 <div className="flex flex-wrap gap-3">
-                  <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100  dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700 ">
+                  <span className="skill-badge px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100  dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700 ">
                     HTML/CSS
                   </span>
-                  <span className="px-4 py-2 bg-green-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
+                  <span className="skill-badge px-4 py-2 bg-green-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
                     JavaScript
                   </span>
-                  <span className="px-4 py-2 bg-purple-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
+                  <span className="skill-badge px-4 py-2 bg-purple-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
                     React.js
                   </span>
-                  <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
+                  <span className="skill-badge px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
                     Node.js
                   </span>
-                  <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
+                  <span className="skill-badge px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
                     Express.js
                   </span>
-                  <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
+                  <span className="skill-badge px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
                     SQL/MongoDB
                   </span>
-                  <span className="px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
+                  <span className="skill-badge px-4 py-2 bg-blue-100 dark:bg-blue-900 to-green-100 dark:text-green-200 rounded-full text-sm font-medium border border-green-200 dark:border-green-700">
                     Git & GitHub
                   </span>
                   
@@ -80,7 +113,7 @@ export default function AadithyaSureshPage() {
                   Education
                 </h2>
                 <div className="space-y-4">
-                  <div className="p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <div className="education-card p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white">Bachelor of Technology in Computer Science</h3>
                     <p className="text-gray-600 dark:text-gray-300">University College of Engineering, Kariyavattom  • 2023 - 2027</p>
                     <p className="text-sm text-gray-500 dark:text-gray-400 mt-2">CGPA: 8.5/10</p>
@@ -94,22 +127,22 @@ export default function AadithyaSureshPage() {
                   Projects
                 </h2>
                 <div className="space-y-4">
-                  <div className="p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <div className="project-card p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white">E Commerce Website</h3>
                     <p className="text-gray-600 dark:text-gray-300 mt-2">A full-stack web application for online shopping built with React, Node.js, and MongoDB. Features include product catalog with filtering and search, user authentication, shopping cart functionality, secure payment integration, and order management. Implemented responsive design for seamless experience across devices and integrated admin panel for inventory management.</p>
                     <a href="#" className="text-blue-600 dark:text-blue-400 hover:underline text-sm mt-2 inline-block">View Project →</a>
                   </div>
-                  <div className="p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <div className="project-card p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white">Netflix Clone</h3>
                     <p className="text-gray-600 dark:text-gray-300 mt-2">A streaming platform replica built with React and Firebase, replicating Netflix's core features. Displays a dynamic movie/show catalog with genres, search functionality, and detailed information pages. Implemented user authentication, personalized watchlist, and responsive UI with smooth animations. Data fetched from TMDB API for real-time movie information..</p>
                     <a href="#" className="text-blue-600 dark:text-blue-400 hover:underline text-sm mt-2 inline-block">View Project →</a>
                   </div>
-                  <div className="p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <div className="project-card p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white">CRUD App</h3>
                     <p className="text-gray-600 dark:text-gray-300 mt-2">A full-stack application demonstrating Create, Read, Update, and Delete operations built with React, Express, and MongoDB. Features include form validation, real-time data updates, and a clean dashboard interface. Perfect for managing tasks, notes, or any data-driven application with a focus on backend functionality and database management.</p>
                     <a href="#" className="text-blue-600 dark:text-blue-400 hover:underline text-sm mt-2 inline-block">View Project →</a>
                   </div>
-                  <div className="p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <div className="project-card p-4 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white"> Todo List App</h3>
                     <p className="text-gray-600 dark:text-gray-300 mt-2">A productivity application built with React and local storage for managing daily tasks. Features include adding, editing, and deleting todos, marking tasks as complete, filtering by status, and data persistence. Includes a clean, intuitive UI with categories and priority levels for better task organization.</p>
                     <a href="#" className="text-blue-600 dark:text-blue-400 hover:underline text-sm mt-2 inline-block">View Project →</a>
