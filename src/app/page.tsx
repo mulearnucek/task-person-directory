@@ -1,5 +1,6 @@
 ﻿import Link from "next/link";
 import Navbar from "@/components/Navbar";
+import { myData } from "./Akash_Krishnan/dataset";
 
 export default function Home() {
   return (
@@ -11,13 +12,13 @@ export default function Home() {
             Person Directory
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-            Click on any person&apos;s name below to view their detailed information and profile.
+            Click on any person&apos;s name below to view their detailed
+            information and profile.
           </p>
         </header>
 
         <main className="max-w-4xl mx-auto">
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-
             {/* David Brown Card */}
             <Link href="/david-brown" className="group">
               <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 p-6 border border-gray-200 dark:border-gray-700 hover:scale-105">
@@ -42,6 +43,31 @@ export default function Home() {
               </div>
             </Link>
 
+            {/* My card */}
+            <Link href="/Akash_Krishnan" className="group">
+              {myData.map((details) => (
+                <div key={details.id} className="bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 p-6 border border-gray-200 dark:border-gray-700 hover:scale-105">
+                  <div className="flex items-center space-x-4">
+                    <div className="flex-shrink-0">
+                      <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white font-semibold text-lg">
+                        {details.first_letter}
+                      </div>
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-xl font-semibold text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                        {details.name}
+                      </h3>
+                      <p className="text-sm text-gray-600 dark:text-gray-400">
+                        {details.study}
+                      </p>
+                      <p className="text-xs text-gray-500 dark:text-gray-500 mt-1">
+                        Age: {details.age} • {details.year}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </Link>
           </div>
         </main>
       </div>
